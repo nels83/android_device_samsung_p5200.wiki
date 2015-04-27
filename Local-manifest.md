@@ -1,5 +1,3 @@
-**Local manifest**
-
     <?xml version="1.0" encoding="UTF-8"?>
     <manifest>
       <remove-project name="CyanogenMod/android_frameworks_native" />
