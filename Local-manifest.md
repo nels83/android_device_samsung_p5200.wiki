@@ -22,6 +22,7 @@
       <project path="kernel/samsung/santos10" name="nels83/android_kernel_samsung_santos10.git" remote="github" revision="cm-12.1" />
       <project path="device/samsung/p5200" name="nels83/android_device_samsung_p5200.git" remote="github" revision="cm-12.1" />
       <project path="device/samsung/p5210" name="nels83/android_device_samsung_p5210.git" remote="github" revision="cm-12.1" />
+      <project path="device/samsung/p5220" name="nels83/android_device_samsung_p5220.git" remote="github" revision="cm-12.1" />
       <project path="vendor/samsung/p52xx" name="nels83/android_vendor_samsung_p52xx.git" remote="github" revision="cm-12.1" />
 
     </manifest>
