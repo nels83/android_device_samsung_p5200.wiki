@@ -5,6 +5,10 @@
       <remove-project name="CyanogenMod/android_frameworks_native" />
       <project path="frameworks/native" name="nels83/android_frameworks_native.git" remote="github" revision="cm-12.1" />
 
+    <remove-project name="platform/hardware/intel/common/libmix" />
+    <project path="hardware/intel/common/libmix" name="nels83/android_hardware_intel_common_libmix.git" remote="github" revision="cm-12.1" />
+
+
       <remove-project name="platform/hardware/intel/img/psb_headers" />
       <project path="hardware/intel/img/psb_headers" name="nels83/android_hardware_intel_img_psb_headers.git" remote="github" revision="ilot-5.1" />
 
