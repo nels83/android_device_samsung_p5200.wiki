@@ -5,6 +5,9 @@
       <remove-project name="CyanogenMod/android_frameworks_native" />
       <project path="frameworks/native" name="nels83/android_frameworks_native.git" remote="github" revision="cm-12.1" />
 
+      <remove-project name="CyanogenMod/android_packages_apps_SetupWizard" />
+      <project path="packages/apps/SetupWizard" name="nels83/android_packages_apps_SetupWizard.git" remote="github" revision="cm-12.1" />
+
       <remove-project name="platform/hardware/intel/common/libmix" />
       <project path="hardware/intel/common/libmix" name="nels83/android_hardware_intel_common_libmix.git" remote="github" revision="cm-12.1" />
 
