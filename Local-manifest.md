@@ -1,12 +1,15 @@
-    <?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
     <manifest>
 
     <!-- Modified projects -->
+      <remove-project name="CyanogenMod/android_frameworks_base" />
+      <project path="frameworks/base" name="nels83/android_frameworks_base" remote="github" revision="cm-12.1" />
+
       <remove-project name="CyanogenMod/android_frameworks_native" />
       <project path="frameworks/native" name="nels83/android_frameworks_native" remote="github" revision="cm-12.1" />
 
-      <remove-project name="CyanogenMod/android_packages_apps_SetupWizard" />
-      <project path="packages/apps/SetupWizard" name="nels83/android_packages_apps_SetupWizard" remote="github" revision="cm-12.1" />
+      <remove-project name="CyanogenMod/android_system_core" />
+      <project path="system/core" name="nels83/android_system_core" remote="github" revision="cm-12.1" />
 
       <remove-project name="platform/hardware/intel/common/libmix" />
       <project path="hardware/intel/common/libmix" name="nels83/android_hardware_intel_common_libmix" remote="github" revision="cm-12.1" />
@@ -20,6 +23,8 @@
 
     <!-- Dependencies -->
       <project path="hardware/samsung" name="CyanogenMod/android_hardware_samsung" remote="github" revision="cm-12.1" />
+      <project path="packages/apps/SamsungServiceMode" name="CyanogenMod/android_packages_apps_SamsungServiceMode" remote="github" revision="cm-12.1" />
+      <project path="hardware/intel/apache-harmony" name="social-design-concepts/vendor_intel_hardware_apache-harmony" remote="github" revision="intel-android-5.0.0_r2.0.1" />
 
     <!-- Device projects -->
       <project path="kernel/samsung/santos10" name="nels83/android_kernel_samsung_santos10" remote="github" revision="cm-12.1" />
