@@ -14,6 +14,9 @@
       <remove-project name="platform/hardware/intel/common/libmix" />
       <project path="hardware/intel/common/libmix" name="nels83/android_hardware_intel_common_libmix" remote="github" revision="cm-12.1" />
 
+      <remove-project name="platform/hardware/intel/common/omx-components" />
+      <project path="hardware/intel/common/omx-components" name="nels83/android_hardware_intel_common_omx-components" remote="github" revision="cm-12.1" />
+
       <remove-project name="platform/hardware/intel/img/psb_video" />
       <project path="hardware/intel/img/psb_video" name="nels83/android_hardware_intel_img_psb_video" remote="github" revision="cm-12.1" />
 
