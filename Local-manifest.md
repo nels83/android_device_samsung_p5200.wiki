@@ -2,6 +2,9 @@
     <manifest>
 
     <!-- Modified projects -->
+      <remove-project name="CyanogenMod/android_external_busybox" />
+      <project path="external/busybox" name="nels83/android_external_busybox" remote="github" revision="cm-12.1" />
+
       <remove-project name="CyanogenMod/android_frameworks_base" />
       <project path="frameworks/base" name="nels83/android_frameworks_base" remote="github" revision="cm-12.1" />
 
