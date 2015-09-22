@@ -9,13 +9,16 @@
       <project path="frameworks/native" name="nels83/android_frameworks_native" remote="github" revision="stable/cm-12.1-YOG4P" />
 
       <remove-project name="platform/hardware/intel/common/libmix" />
-      <project path="hardware/intel/common/libmix" name="nels83/android_hardware_intel_common_libmix" remote="github" revision="stable/cm-12.1-YOG4P" />
+      <project path="hardware/intel/common/libmix" name="nels83/android_hardware_intel_common_libmix" remote="github" revision="android-5.1.1_r3" />
 
       <remove-project name="platform/hardware/intel/common/omx-components" />
-      <project path="hardware/intel/common/omx-components" name="nels83/android_hardware_intel_common_omx-components" remote="github" revision="stable/cm-12.1-YOG4P" />
+      <project path="hardware/intel/common/omx-components" name="nels83/android_hardware_intel_common_omx-components" remote="github" revision="android-5.1.1_r3" />
 
       <remove-project name="platform/hardware/intel/img/psb_video" />
-      <project path="hardware/intel/img/psb_video" name="nels83/android_hardware_intel_img_psb_video" remote="github" revision="stable/cm-12.1-YOG4P" />
+      <project path="hardware/intel/img/psb_video" name="nels83/android_hardware_intel_img_psb_video" remote="github" revision="android-5.1.1_r3" />
+
+      <remove-project name="CyanogenMod/android_external_busybox" />
+      <project path="external/busybox" name="nels83/android_external_busybox" remote="github" revision="stable/cm-12.1-YOG4P" />
 
     <!-- Dependencies -->
       <project path="hardware/samsung" name="CyanogenMod/android_hardware_samsung" remote="github" revision="stable/cm-12.1-YOG4P" />
