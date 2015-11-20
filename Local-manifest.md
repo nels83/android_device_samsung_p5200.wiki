@@ -17,8 +17,8 @@
       <remove-project name="platform/hardware/intel/img/psb_video" />
       <project path="hardware/intel/img/psb_video" name="nels83/android_hardware_intel_img_psb_video" remote="github" revision="android-5.1.1_r26" />
 
-    <!--  <remove-project name="CyanogenMod/android_external_busybox" />
-      <project path="external/busybox" name="nels83/android_external_busybox" remote="github" revision="stable/cm-12.1-YOG4P" /> -->
+    <remove-project name="CyanogenMod/android_external_busybox" />
+      <project path="external/busybox" name="nels83/android_external_busybox" remote="github" revision="stable/cm-12.1-YOG7D" />
 
     <!-- Dependencies -->
       <project path="hardware/samsung" name="CyanogenMod/android_hardware_samsung" remote="github" revision="stable/cm-12.1-YOG7D" />
